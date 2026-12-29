@@ -12,6 +12,8 @@
 
 快速开始：在 [Releases](https://github.com/Douglath/voxel-chibi-character/releases) 下载所需 ZIP，解压后把顶层技能目录复制到 skills 目录，然后对助手说“用 voxel-chibi-character，快速预览模式，根据这张参考图建模”。建模需要 Node.js，打包离线 HTML 需要 Python；Three.js 0.180.0 已随包附带。这是一套由助手执行的规则、母版和脚手架，不是自动识图建模服务；每个新角色都要按参考调整造型、绑定并验收。详细安装、模式和限制见下文。
 
+如果手头暂时没有本地 Codex、Node.js 或 Python 环境，也可以直接在浏览器[上传角色图生成 Q 版体素模型](https://socialistic.ai/zh/skill/voxel-chibi-character-d92118?utm_source=github&utm_medium=readme&utm_campaign=20261228-trending-ai-skill-authors&utm_content=hyperlink)（免本地安装与 Key 配置，按同源规则与脚手架运行）。
+
 ## 当前版本
 
 以当前银灰狼耳少女为唯一基准的第二版体素角色 skill。保留调用名称 `voxel-chibi-character`，同时包含独立出图 `chibi-character-sheet` 与本地一体化 `character-sheet-to-voxel` 入口。
